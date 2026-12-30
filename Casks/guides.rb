@@ -1,8 +1,8 @@
 cask "guides" do
-  version "0.0.1"
-  sha256 "727d9980937b83118654b2423ea8e811f2d07091a4af45e88d8ff3c63bb46e35"
+  version "0.1.0"
+  sha256 "fe8422ec54cbfe001f4c31c2bb05b7ed1b9fc307d7683be8a953a8a3e9588685"
 
-  url "https://github.com/davep/guides/releases/download/v0.0.1/Guides-#{version}-macos-universal.dmg"
+  url "https://github.com/davep/guides/releases/download/v0.1.0/Guides-#{version}-macos-universal.dmg"
   name "Guides"
   desc "Cross-platform GUI Norton Guide reader"
   homepage "https://github.com/davep/guides"
