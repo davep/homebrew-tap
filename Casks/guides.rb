@@ -1,8 +1,8 @@
 cask "guides" do
-  version "0.1.0"
-  sha256 "fe8422ec54cbfe001f4c31c2bb05b7ed1b9fc307d7683be8a953a8a3e9588685"
+  version "0.2.0"
+  sha256 "d7057b6243441f299d6e9b521c1647dfed07ad3bb72c1b8ac62c6be74d33a21f"
 
-  url "https://github.com/davep/guides/releases/download/v0.1.0/Guides-#{version}-macos-universal.dmg"
+  url "https://github.com/davep/guides/releases/download/v0.2.0/Guides-#{version}-macos-universal.dmg"
   name "Guides"
   desc "Cross-platform GUI Norton Guide reader"
   homepage "https://github.com/davep/guides"
@@ -13,6 +13,14 @@ cask "guides" do
     system_command "/usr/bin/xattr",
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/Guides.app"],
                    sudo: false
+
+    lsregister = "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister"
+    if File.executable?(lsregister)
+      system_command lsregister,
+                     args: ["-f", "#{appdir}/Guides.app"],
+                     sudo: false,
+                     must_succeed: false
+    end
   end
 
   zap trash: [
