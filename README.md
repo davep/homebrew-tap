@@ -1,19 +1,12 @@
 # homebrew-tap
 
-Personal [Homebrew](https://brew.sh/) tap for software by Dave Pearson.
+Personal [Homebrew](https://brew.sh/) tap.
 
 ## Usage
 
-Add this tap:
+Install a cask from this tap:
 
 ```sh
-brew tap davep/tap
-```
-
-Install a formula or cask from this tap:
-
-```sh
-brew install davep/tap/<formula>
 brew install --cask davep/tap/<cask>
 ```
 
@@ -26,13 +19,21 @@ brew upgrade
 Uninstall a package:
 
 ```sh
-brew uninstall <formula>
 brew uninstall --cask <cask>
 ```
 
 ## Contents
 
-- `Formula/` contains Homebrew formulae.
 - `Casks/` contains macOS application casks.
 
-Definitions in this repository are updated by the release workflows of their respective projects.
+Definitions in this repository are updated by the release workflows of their
+respective projects.
+
+## Projects
+
+The following projects are made available via here:
+
+- [Guides](https://github.com/davep/guides) - A cross-platform GUI-based
+  Norton Guide reader
+
+[//]: # (README.md ends here)
